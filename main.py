@@ -79,6 +79,7 @@ while listener.running:
     if last_key is not None:
         print('listener is still running')
         main(last_key)
+        # last_key = None -> prematurely stops the loop from happening
     
 
 
